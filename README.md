@@ -13,7 +13,7 @@ flowchart LR
     end
 
     subgraph AWS["AWS Cloud (ap-south-1 Mumbai)"]
-        subgraph EC2["Amazon Linux 2023 EC2 (t3.micro)"]
+        subgraph EC2["Amazon Linux 2023 EC2 (c7i-flex.large)"]
             MAINTF["main.tf<br/>(kreuzwerker/docker Provider)"]
             DOCKER["Docker Engine"]
             NGINX["Container: terraform-nginx-demo<br/>Image: nginx:latest<br/>Port: 8080 -> 80"]
