@@ -47,7 +47,7 @@ flowchart TD
 
 | File | Description |
 | :--- | :--- |
-| `ec2.tf` | Provisions the Amazon Linux 2023 EC2 instance (`t3.micro`) in AWS Mumbai (`ap-south-1`). |
+| `ec2.tf` | Provisions the Amazon Linux 2023 EC2 instance (`c7i-flex.large`) in AWS Mumbai (`ap-south-1`). |
 | `main.tf` | Configures the `kreuzwerker/docker` provider to pull `nginx:latest` and run `terraform-nginx-demo` on host port `8080`. |
 | `execution_logs.txt` | Complete CLI logs capturing `init`, `plan`, `apply`, `curl` HTTP `200 OK` check, `state list`, and `destroy`. |
 | `terraform.tfstate` | Terraform state file for the AWS EC2 provisioning configuration. |
